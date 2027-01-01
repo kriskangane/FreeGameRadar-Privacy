@@ -4,7 +4,7 @@
 **Last Updated:** January 1, 2027  
 **Version:** 1.2  
 **Developer:** Krishna Kangane  
-**Telegram Bot:** *A potentially unsafe link has been removed*
+**Telegram Bot:** https://t.me/FreeGameRadar_Newbot
 
 ### 1. Introduction
 
@@ -262,7 +262,7 @@ The latest revision date will appear at the beginning of this document.
 
 **Developer:** Krishna Kangane  
 **Project:** FreeGame Radar  
-**Telegram:** *A potentially unsafe link has been removed*
+**Telegram:** https://t.me/FreeGameRadar_Newbot
 
 For privacy-related questions or data deletion requests, users should use the developer contact method published alongside this policy.
 
